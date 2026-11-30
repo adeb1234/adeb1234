@@ -1,6 +1,5 @@
 ## Hi there 👋
 ![ME!](darth vader.webp)
-**adeb1234/adeb1234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Where you go to school (or have gone to school): lphs
 The first piece of technology you owned: ipad
