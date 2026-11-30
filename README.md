@@ -1,5 +1,5 @@
 ## Hi there 👋
-![ME!](darth vader.webp)
+![ME!](darthvader.png)
 
 Where you go to school (or have gone to school): lphs
 The first piece of technology you owned: ipad
